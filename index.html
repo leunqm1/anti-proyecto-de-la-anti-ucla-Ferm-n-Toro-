@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Academia - Versión Plain</title>
+</head>
+<body>
+    <h1>Gestión Academia (Modo Plain)</h1>
+    <button id="btInscribir">Inscribir Estudiante</button>
+
+    <div id="contenedorReporte" style="display: none; border: 1px solid black; margin-top: 10px; padding: 10px;">
+        <h3>Reporte General</h3>
+        <p>Ingresos: $<span id="repIngresos">0.00</span></p>
+        <p>Descuentos: $<span id="repDescuentos">0.00</span></p>
+        <p>Inglés: <span id="repIngles">0</span>% | Comp: <span id="repComp">0</span>% | IA: <span id="repIA">0</span>%</p>
+        <p>Menores: <span id="repMenor">0</span>% | Regulares: <span id="repReg">0</span>% | Mayores: <span id="repMayor">0</span>%</p>
+    </div>
+
+    <div id="seccionPrincipal" style="display: none; border: 1px solid gray; margin-top: 10px; padding: 10px;">
+        <h3>Datos del Estudiante</h3>
+        Nombre: <input type="text" id="inNombre"><br>
+        Apellido: <input type="text" id="inApellido"><br>
+        Cédula: <input type="text" id="inCedula"><br>
+        Fecha Nac: <input type="date" id="inFechaNacimiento"><br>
+        Sexo: <select id="InSexo"><option value="M">M</option><option value="F">F</option></select><br>
+        Curso: <select id="inCurso"><option value="1">Inglés</option><option value="2">Comp</option><option value="3">IA</option></select><br>
+        <button id="btAceptar">Aceptar</button>
+        <button id="btCancelar">Cancelar</button>
+    </div>
+
+    <script type="module" src="./dist/controllers/Cl_cPersona.js"></script>
+</body>
+</html>
